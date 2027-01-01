@@ -14,6 +14,7 @@
 | 类型 | 报告 | 目标 | 状态 |
 | --- | --- | --- | --- |
 | N-day | [directus-CVE-2022-23080](nday/directus-CVE-2022-23080/README.md) | directus/directus v9.6.0（CVE-2022-23080） | 静态复现完成，1 finding |
+| N-day | [casdoor-CVE-2022-24124](nday/casdoor-CVE-2022-24124/README.md) | casdoor/casdoor v1.13.0（CVE-2022-24124） | 静态复现完成，4 findings（同一链路） |
 
 ## 提交说明
 

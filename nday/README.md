@@ -12,3 +12,4 @@
 目前收录：
 
 - [directus-CVE-2022-23080](directus-CVE-2022-23080/README.md)：Directus v9.6.0 媒体导入 SSRF，YASA v0.3.3 命中 1 条 `importURL -> axios.get` 链路。
+- [casdoor-CVE-2022-24124](casdoor-CVE-2022-24124/README.md)：Casdoor v1.13.0 `/api/get-organizations` `field` SQL 注入，YASA v0.3.3 命中 4 条等价 `GoSqlInjection` 链路。
