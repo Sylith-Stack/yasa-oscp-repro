@@ -1,0 +1,10 @@
+# 私有/临时材料，禁止进入公开仓库
+private/
+*.env
+.env*
+*.key
+*.pem
+*.log.tmp
+node_modules/
+# 大体积临时目录（如需保留证据请仅提交报告所需日志/SARIF）
+tmp/
