@@ -15,6 +15,7 @@
 | --- | --- | --- | --- |
 | N-day | [directus-CVE-2022-23080](nday/directus-CVE-2022-23080/README.md) | directus/directus v9.6.0（CVE-2022-23080） | 静态复现完成，1 finding |
 | N-day | [casdoor-CVE-2022-24124](nday/casdoor-CVE-2022-24124/README.md) | casdoor/casdoor v1.13.0（CVE-2022-24124） | 静态复现完成，4 findings（同一链路） |
+| N-day | [gradio-CVE-2024-1728](nday/gradio-CVE-2024-1728/README.md) | gradio-app/gradio 4.19.1（CVE-2024-1728） | 静态复现完成，1 finding |
 
 ## 提交说明
 
